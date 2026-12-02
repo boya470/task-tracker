@@ -1,0 +1,6 @@
+fastapi[standard]
+sqlalchemy
+alembic
+psycopg[binary]
+pwdlib[argon2]
+pyjwt
